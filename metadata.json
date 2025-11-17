@@ -1,0 +1,5 @@
+{
+  "name": "Digital Twin Network Failover",
+  "description": "A simulation of a digital twin-based router failover system with fault injection and an intelligent network agent for troubleshooting and recovery.",
+  "requestFramePermissions": []
+}
